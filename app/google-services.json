@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "717135774946",
+    "firebase_url": "https://movieflix-ab429-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "movieflix-ab429",
+    "storage_bucket": "movieflix-ab429.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:717135774946:android:5ede479042b4f053ddcabb",
+        "android_client_info": {
+          "package_name": "com.yourname.movieflix"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDs0zbwPEzujkXN6YTI_5oisjpHLnqb50E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
